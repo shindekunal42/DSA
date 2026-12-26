@@ -7,6 +7,7 @@
 | [0015-3sum](https://github.com/shindekunal42/DSA/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/shindekunal42/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shindekunal42/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shindekunal42/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0283-move-zeroes](https://github.com/shindekunal42/DSA/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/shindekunal42/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
@@ -23,6 +24,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/shindekunal42/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shindekunal42/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/shindekunal42/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 ## Hash Table
 |  |
 | ------- |
